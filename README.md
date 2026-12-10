@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-ranchi-resume-template?ref=github)
 
-![IIM Ranchi Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25962-5c71-72c4-bb4d-7741cd0bb665/1796801399788.webp)
+![IIM Ranchi Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25962-5c71-72c4-bb4d-7741cd0bb665/1796801399788.webp)
 
 [Download the sample PDF](iim-ranchi-resume-template.pdf)
 
